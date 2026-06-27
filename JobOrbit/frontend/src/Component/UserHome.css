@@ -1,0 +1,135 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    /* background-color: #f0f0f0; */
+  }
+  
+  /* Navbar Styling */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    /* background-color: transparent; */
+    color:black;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 2; /* Set navbar above the overlay */
+  }
+  
+  .logo {
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  .nav-links {
+    list-style-type: none;
+    display: flex;
+  }
+  
+  .nav-links li {
+    margin-left: 20px;
+  }
+  
+  .nav-links a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  
+  
+  /* Hero Section Styling */
+  .hero {
+    background-image: url('https://your-image-url.com'); /* Replace with your actual image URL */
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+  }
+  
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1; /* The overlay is below the navbar */
+  }
+  
+  .hero-content {
+    text-align: center;
+    color: black;
+    z-index: 2; /* Ensure hero content is above the overlay */
+  }
+  
+  .hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+  }
+  
+  .hero p {
+    font-size: 18px;
+    margin-bottom: 40px;
+  }
+  
+  .search-bar {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .search-bar input, .search-bar select, .search-button {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+  }
+  
+  .search-bar input {
+    width: 200px;
+  }
+  
+  .search-button {
+    background-color: #007bff;
+    color:black;
+    cursor: pointer;
+  }
+  
+  
+  
+  /* 
+  
+  .cta-buttons {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .cta-buttons .post-job-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .cta-buttons .want-job-btn {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+  } */

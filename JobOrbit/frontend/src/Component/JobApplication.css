@@ -1,0 +1,97 @@
+/* General body styling with a background image */
+body {
+  font-family: 'Arial', sans-serif; /* Clean and readable font */
+  margin: 0;
+  padding: 0;
+  background: url('https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80') no-repeat center center fixed;
+
+background-size: cover;
+  color: #e176c3; /* Dark text for strong contrast */
+  line-height: 1.6;
+}
+
+/* Transparent container for content */
+.container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.95); /* Slight transparency for better focus */
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(90, 58, 184, 0.2); /* Subtle shadow for depth */
+  text-align: center;
+}
+
+/* Section headers */
+.container h2 {
+  font-size: 2.2em; /* Larger font size for readability */
+  margin-bottom: 20px;
+  color: #004085; /* Darker blue for clarity */
+  text-shadow: 1px 1px 2px rgba(43, 54, 175, 0.2); /* Gentle shadow to stand out */
+}
+
+/* Links styling */
+.container a {
+  color: #004085;
+  font-size: 1em;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.container a:hover {
+  text-decoration: underline;
+  color: #c8394c; /* Darker blue for hover effect */
+}
+
+/* Table container styling */
+.table-container {
+  margin: 30px auto;
+  overflow-x: auto; /* Enables horizontal scrolling for smaller screens */
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: 1em; /* Font size balanced for readability */
+  background: rgba(255, 255, 255, 0.98); /* Almost opaque for clarity */
+}
+
+table th,
+table td {
+  padding: 15px 20px;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+table th {
+  background-color: #004085; /* Dark blue for headers */
+  color: #fff; /* White text for strong contrast */
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+table tr:nth-child(even) {
+  background-color: #f8f9fa; /* Soft gray for alternating rows */
+}
+
+table tr:hover {
+  background-color: #e2e6ea; /* Light blue-gray highlight on hover */
+}
+
+/* Font size and spacing adjustments for smaller screens */
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+  }
+
+  table th,
+  table td {
+    padding: 10px;
+    font-size: 0.95em; /* Slightly smaller font for mobile */
+  }
+
+  .container h2 {
+    font-size: 1.8em; /* Adjust header size for small screens */
+  }
+}
